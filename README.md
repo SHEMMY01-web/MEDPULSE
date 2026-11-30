@@ -13,7 +13,7 @@
 
 ## 🌐 Live Production Application
 🔗 **Live Web App:** [https://medical-hybrid-study.web.app](https://medical-hybrid-study.web.app)  
-🎥 **Submission Video:** [YouTube Demo Walkthrough](https://youtu.be/your-demo-link) *(replace with your submission link)*  
+🎥 **Submission Video:** [YouTube Demo Walkthrough](https://youtu.be/your-demo-link)
 🏆 **Devpost Submission:** [#BuildHybridAI 2026 on Devpost](https://devpost.com/submit-to/31808-buildhybridai-2026)
 
 ---
